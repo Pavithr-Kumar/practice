@@ -9,5 +9,6 @@ public class CheckArrayIsSorted {
           }
         }
         System.out.println("Is Sorted "+isSorted);
+        System.out.println("Hello");
     }
 }
